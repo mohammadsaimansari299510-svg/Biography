@@ -1,0 +1,202 @@
+body {
+    background: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #daa520 !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+h2 {
+    color: #DAA520 !important;
+}
+
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    padding: 40px 30px;
+    border-bottom: 1px solid black;
+}
+
+.left {
+    width: 55%;
+}
+
+.left h2 {
+    color: #DAA520 !important;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.right {
+    width: 40%;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    /* box-shadow: 0 0 20px; */
+}
+
+@media(max-width: 900px) {
+    .row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .right img {
+        max-width: 100%;
+        height: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .container {
+        flex-direction: column-reverse;
+        /* Keep image on top/bottom as per design preference? Actually col-reverse puts it on top usually if it was 2nd in DOM */
+        height: auto;
+        padding: 40px 20px;
+        /* Reduced side padding */
+        text-align: center;
+        justify-content: center;
+    }
+
+    .text-section {
+        max-width: 100%;
+    }
+
+    .profile-img {
+        width: 100%;
+        max-width: 400px;
+        /* Limit max width */
+        height: auto;
+        margin-bottom: 30px;
+    }
+
+    .main-heading {
+        font-size: 3rem !important;
+        /* Fixed huge font size */
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: black;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    /* Use min-height to allow content to grow */
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 5%;
+    /* Use percentage padding */
+    gap: 40px;
+}
+
+.text-section {
+    max-width: 50%;
+}
+
+.main-heading {
+    font-size: clamp(3rem, 5vw, 6rem) !important;
+    /* Responsive font size */
+    color: #DAA520 !important;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: "playfair Display", serif;
+}
+
+.quote {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.profile-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 0 15px rgba(218, 165, 32, 0.3);
+}
+
+.glow-gold {
+    text-shadow: 0px 0px 6px #DAA520 !important;
+}
+
+.navbar-brand img {
+    width: auto;
+    height: 10%;
+    filter: brightness(1.4);
+    /* increases visibility */
+    margin-right: 10px;
+}
+
+.navbar {
+    background-color: rgb(46, 46, 46) !important;
+    border-bottom: 2px solid #DAA520 !important;
+}
+
+.navbar-toggler {
+    border-color: #DAA520 !important;
+}
+
+.navbar-toggler .fa-bars {
+    color: white !important;
+}
+
+a {
+    text-decoration: underline;
+    color: #FFD700 !important;
+}
+
+a:hover {
+    color: #FFF1A8 !important;
+    /* soft glow */
+}
+
+.nav-link {
+    color: #E6E6E6 !important;
+    font-weight: 500;
+
+}
+
+
+
+.heading {
+    border-bottom: 2px solid #DAA520 !important;
+    font-family: "playfair Display", serif;
+    font-size: 60px;
+
+}

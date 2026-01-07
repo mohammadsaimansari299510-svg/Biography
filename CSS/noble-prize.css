@@ -1,0 +1,645 @@
+.container {
+  width: 100%;
+  /* height: 100vh; */
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+}
+
+.text-section {
+  max-width: 45%;
+}
+
+.main-heading {
+  font-size: 38px;
+  font-family: 700;
+  color: black !important;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  font-family: "playfair Display", serif;
+
+}
+
+.quote {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.profile-img {
+  width: 550px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-decoration: underline;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+h1.haeding-text1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: #daa520 !important;
+  font-family: "playfair Display", serif;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+  font-family: "playfair Display", serif;
+  text-decoration: underline;
+   font-size: 3rem;;
+
+}
+
+.prize-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 60px 10%;
+  gap: 40px;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+}
+
+.prize-box1 {
+  flex: 1 1 400px;
+  /* Grow, shrink, base width */
+  max-width: 100%;
+}
+
+p.pharagraph1 {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-family: sans-serif;
+}
+
+h2.heading2 {
+  text-align: center;
+  font-family: "playfair Display", serif;
+  color: #daa520 !important;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  background: url(./images/heading-background.jpg);
+  background-size: cover;
+  padding: 20px;
+  margin-bottom: 3rem;
+  background-color: black;
+  text-decoration: underline;
+  width: 100%;
+  /* Full width */
+}
+
+.nobel-prize-cards-container.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  background-color: black;
+  color: white;
+  padding: 0 5%;
+}
+
+/* Common card styling */
+.card-wrapper {
+  flex: 1 1 300px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-wrapper img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Remove crazy vh positioning classes */
+.card.col1,
+.card.col2,
+.card.col3 {
+  width: 100%;
+  position: static;
+}
+
+img.card-img-top1,
+img.card-img-top2,
+img.card-img-top3 {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  position: static;
+}
+
+h5.card-text1 {
+  display: block;
+  /* changed from flex */
+  text-align: center;
+  color: #daa520 !important;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+h1.heading3 {
+  text-align: center;
+  color: #daa520 !important;
+  background: url(./images/heading-background.jpg);
+  width: 100%;
+  padding: 20px;
+  margin-top: 3rem;
+  background-color: black;
+  font-family: "playfair Display", serif;
+  font-size: 3rem;
+}
+
+/* Alternate Section Styling (Text Left, Image Right) */
+.content-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+  background-color: black;
+  color: white;
+}
+
+.content-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.content-text {
+  flex: 1;
+}
+
+.content-text h2 {
+  color: #daa520 !important;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  font-family: "playfair Display", serif;
+}
+
+.content-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.content-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.content-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Map specific old chaotic classes to new structure if HTML isn't changed */
+/* We will need to assume the HTML has these classes and we can override them to behave like the above */
+/* Actually, for the best result, I should probably standardise the CSS selectors to match existing HTML but force them into this layout */
+
+h2.heading4,
+h2.heading5,
+h2.haeding6 {
+  margin: 0;
+  padding: 0;
+  color: #daa520 !important;
+  font-size: 2.5rem;
+  font-family: "playfair Display", serif;
+  background: transparent;
+  display: block;
+}
+
+p.pharagraph2,
+p.pharagraph3,
+p.pharagraph4 {
+  display: block;
+  width: 100%;
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: white;
+  background-color: black;
+}
+
+img.marie-image2,
+img.marie-image3,
+img.marie-image4 {
+  display: block;
+  margin: 0;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+/* Explicitly override the 'flex plus absolute margin' chaos */
+/* Grouping them logically requires HTML knowledge, but we can make them flow normally */
+/* The HTML likely controls the grouping. We just need to make the elements behave as blocks/flex items */
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  /* Ensure rows wrap */
+}
+
+.tm {
+  background-color: black;
+}
+
+.navbar {
+  background-color: rgb(46, 46, 46) !important;
+  border-bottom: 2px solid #DAA520 !important;
+}
+
+.navbar-toggler {
+  border-color: #DAA520 !important;
+}
+
+.navbar-toggler .fa-bars {
+  color: white !important;
+}
+
+a {
+  text-decoration: underline;
+  color: #FFD700 !important;
+}
+
+a:hover {
+  color: #FFF1A8 !important;
+  /* soft glow */
+}
+
+.nav-link {
+  color: #E6E6E6 !important;
+  font-weight: 500;
+
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-sections {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #444 !important;
+}
+
+/* Footer About Section */
+footer {
+  background: #050505 !important;
+  padding: 40px 20px;
+  border-top: 2px solid #DAA520 !important;
+  text-align: center;
+}
+
+.footer-about {
+  max-width: 300px;
+}
+
+.footer-about h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  color: #cccccc !important;
+}
+
+/* Footer Navigation Links */
+.footer-nav h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-nav ul li {
+  margin-bottom: 10px;
+}
+
+.footer-nav ul li a {
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+  color: #DAA520 !important;
+
+}
+
+footer a:hover {
+  color: #FFD700 !important;
+}
+
+.navbar-brand img {
+  width: auto;
+  height: 10%;
+  filter: brightness(1.4);
+  /* increases visibility */
+  margin-right: 10px;
+}
+
+.navbar-logo {
+  height: 60px;
+  width: auto;
+}
+
+.achievement-det-1 {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 0;
+}
+
+.achievement-det-1 div {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.achievement-det-1 div img {
+  border-radius: 25px;
+  width: 100%;
+  height: auto;
+}
+
+@media(max-width: 900px) {
+  .container {
+    flex-direction: column-reverse;
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .text-section {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .profile-img {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .main-heading {
+    font-size: 2.5rem;
+  }
+
+  h1.haeding-text1 {
+    font-size: 2rem;
+    padding: 0;
+    width: 100%;
+  }
+
+  .prize-container {
+    flex-direction: column;
+    padding: 20px;
+    height: auto;
+  }
+
+  .prize-box1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  p.pharagraph1 {
+    font-size: 16px;
+  }
+
+  h2.heading2,
+  h1.heading3,
+  h2.heading4,
+  h2.heading5,
+  h2.haeding6 {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+    padding: 10px;
+    left: auto;
+    top: auto;
+    text-align: center;
+    background: none;
+    background-color: black;
+    font-size: 24px !important;
+    font-family: "playfair Display", serif;
+
+  }
+
+  /* Stack content sections vertically on mobile */
+  .content-section {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .content-section.reverse {
+    flex-direction: column;
+  }
+
+  .content-text,
+  .content-image {
+    width: 100%;
+    text-align: center;
+  }
+
+  .content-text p {
+    text-align: left;
+    /* Better readability */
+  }
+
+  .nobel-prize-cards-container.row {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .card.col1,
+  .card.col2,
+  .card.col3 {
+    width: 100%;
+    left: auto;
+    top: auto;
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  img.card-img-top1,
+  img.card-img-top2,
+  img.card-img-top3 {
+    width: 100%;
+    height: auto;
+    left: auto;
+    position: static;
+  }
+
+  p.pharagraph2,
+  p.pharagraph3,
+  p.pharagraph4 {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    text-align: justify;
+  }
+
+  img.marie-image2,
+  img.marie-image3,
+  img.marie-image4 {
+    margin: 20px auto;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .achievement-det-1 {
+    flex-direction: column;
+  }
+
+  .achievement-det-1 div {
+    width: 100%;
+    padding: 20px;
+  }
+}
+/* --- Redesigned Achievement Section Styles --- */
+
+.achievement-section {
+  padding: 80px 10%;
+  background-color: black;
+  color: white;
+  width: 100%;
+}
+
+.section-title {
+  text-align: center;
+  color: #daa520 !important;
+  font-family: 'playfair Display', serif;
+  font-size: 3.5rem;
+  margin-bottom: 80px;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  background-color: black;
+}
+
+.achievement-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  margin-bottom: 100px;
+}
+
+.achievement-row:last-child {
+  margin-bottom: 0;
+}
+
+.achievement-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.achievement-content {
+  flex: 1;
+}
+
+.achievement-content h2 {
+  color: #daa520;
+  font-family: 'playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.achievement-content p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+  text-align: justify;
+  font-family: sans-serif;
+}
+
+.achievement-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.achievement-image img {
+  width: 100%;
+  max-width: 550px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid rgba(218, 165, 32, 0.3);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-image img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(218, 165, 32, 0.15);
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .achievement-section {
+    padding: 50px 5%;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+  }
+
+  .achievement-row {
+    flex-direction: column-reverse !important;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .achievement-row.reverse {
+    flex-direction: column-reverse !important;
+  }
+
+  .achievement-content h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .achievement-content p {
+    text-align: left;
+  }
+
+  .achievement-image img {
+    height: 300px;
+    width: 100%;
+  }
+}
